@@ -286,4 +286,19 @@ Il faudra aussi mettre l'application à jour en local
 brew update
 brew upgrade stock-tui
 stock-tui -version
+```
+
+## Captures d'écran
+
+| Authentification | Accueil |
+|---|---|
+| ![Connexion](previews/login.png) | ![Accueil](previews/home.png) |
+
+| Produits | Edition Produit |
+|---|---|
+| ![Liste des produits](previews/products.png) | ![Edition d'un produit](previews/edit.png) |
+
+| Fournisseurs | Historique Transaction |
+|---|---|
+| ![Liste des fournisseurs](previews/suppliers.png) | ![Historique des transactions](previews/transaction-history.png) |
 ``` 
